@@ -5,11 +5,10 @@ final_result = 0
 with open('input.txt') as f:
     input_file = f.read()
     multiplication_enabled = True
+    mul_operator = ""
+    do_dont_operator = ""
+    inside_mul_operator = False
     for line in input_file.splitlines():
-        mul_operator = ""
-        do_dont_operator = ""
-        inside_mul_operator = False
-
         for character in line:
             # parse do don't operations
             if character == "d":
